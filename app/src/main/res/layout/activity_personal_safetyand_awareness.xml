@@ -208,48 +208,6 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Important Contacts Heading -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="12dp"
-            android:background="#C90068"
-            android:padding="12dp"
-            android:text="📞 Important Contacts in Pakistan"
-            android:textColor="#FFFFFF"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:gravity="center"/>
-
-        <!-- Contact Numbers -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="12dp"
-            android:padding="10dp"
-            android:orientation="vertical">
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Police          15\n\nRescue         1122\n\nCybercrime (NCCIA)    1799\n\nPunjab Women Helpline    1043"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="#880044"
-                android:gravity="center"
-                android:lineSpacingExtra="5dp"/>
         </LinearLayout>
-
-        <!-- Footer -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="15dp"
-            android:text="♡ Be Safe, Stay Aware! ♡"
-            android:textSize="20sp"
-            android:textStyle="bold|italic"
-            android:textColor="#C90068"
-            android:gravity="center"/>
-
     </LinearLayout>
 </ScrollView>

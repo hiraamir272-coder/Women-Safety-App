@@ -5,10 +5,12 @@ import android.os.Bundle;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
-
+import android.widget.Button;
+import android.content.Intent;
+import android.view.View;
 public class SafePlaceAtivity extends AppCompatActivity {
     LinearLayout cardPolice, cardHospital, cardHelpCenter, cardPublic;
-
+    Button btnGoToEmergencyGuidence;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -20,6 +22,15 @@ public class SafePlaceAtivity extends AppCompatActivity {
 
         TextView btnHome = findViewById(R.id.btnHome);
         btnHome.setOnClickListener(v -> finish());
+        // Go to Emergency Guidence Button
+        btnGoToEmergencyGuidence = findViewById(R.id.btnGoToEmergencyGuidence);
+        btnGoToEmergencyGuidence.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(SafePlaceAtivity.this, EmergencyGuidence.class);
+                startActivity(intent);
+            }
+        });
 
         // Cards
         cardPolice = findViewById(R.id.cardPolice);

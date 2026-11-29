@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -27,7 +26,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Emergency Guidance"
+            android:text="Emergency Guidence"
             android:textColor="#1565C0"
             android:textSize="38sp"
             android:textStyle="bold"
@@ -53,6 +52,7 @@
             android:layout_marginBottom="12dp">
 
             <TextView
+                android:id="@+id/btnEmergencyCall"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="1.📞 Call Emergency Services"
@@ -78,6 +78,7 @@
             android:layout_marginBottom="12dp">
 
             <TextView
+                android:id="@+id/btnEmergencyExit"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="2.🚪 Emergency Exit"
@@ -103,6 +104,7 @@
             android:layout_marginBottom="12dp">
 
             <TextView
+                android:id="@+id/btnDigitalSafety"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="3.📱 Digital Safety"
@@ -128,6 +130,7 @@
             android:layout_marginBottom="12dp">
 
             <TextView
+                android:id="@+id/btnWarningSigns"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="4.⚠ Recognize Warning Signs"
@@ -153,6 +156,7 @@
             android:layout_marginBottom="16dp">
 
             <TextView
+                android:id="@+id/btnProtectSelf"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="5.🛡 Protect Yourself"
