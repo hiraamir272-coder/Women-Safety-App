@@ -21,7 +21,7 @@
             android:textStyle="bold"
             android:textColor="#FFFFFF"
             android:gravity="center"
-            android:background="#C53B50"/>
+            android:background="#C2185B"/>
 
         <!-- First Row -->
 
@@ -35,8 +35,9 @@
                 android:layout_height="120dp"
                 android:layout_weight="1"
                 android:text="📍 Plan Your Route&#10;Always plan your journey and prefer familiar routes."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
 
@@ -45,8 +46,9 @@
                 android:layout_height="120dp"
                 android:layout_weight="1"
                 android:text="👥 Stay Connected&#10;Keep a trusted person informed about your journey."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
 
@@ -63,19 +65,21 @@
                 android:layout_width="0dp"
                 android:layout_height="130dp"
                 android:layout_weight="1"
-                android:text="👁 Be Aware of Your Surroundings&#10;Notice what is happening around you."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
                 android:gravity="center"
-                android:padding="8dp"/>
+                android:padding="8dp"
+                android:text="👁 Be Aware of Your Surroundings&#10;Notice what is happening around you."
+                android:textColor="#C2185B"
+                android:textSize="16sp" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="130dp"
                 android:layout_weight="1"
                 android:text="🛡 Trust Your Instincts&#10;If something feels wrong, seek help immediately."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
 
@@ -93,8 +97,9 @@
                 android:layout_height="130dp"
                 android:layout_weight="1"
                 android:text="📱 Keep Your Phone Ready&#10;Keep your phone charged and emergency contacts accessible."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
 
@@ -103,8 +108,9 @@
                 android:layout_height="130dp"
                 android:layout_weight="1"
                 android:text="🔒 Protect Personal Information&#10;Avoid sharing personal details publicly."
-                android:textSize="14sp"
-                android:textColor="#A65C68"
+                android:textSize="16sp"
+                android:textColor="#C2185B"
+                android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
 
@@ -120,7 +126,7 @@
             android:textStyle="bold"
             android:textColor="#FFFFFF"
             android:gravity="center"
-            android:background="#C53B50"
+            android:background="#C2185B"
             android:layout_marginTop="5dp"/>
 
         <!-- Emergency Numbers First Row -->
@@ -137,7 +143,8 @@
                 android:text="🚔&#10;Police&#10;📞 15"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
             <TextView
@@ -147,7 +154,8 @@
                 android:text="🚑&#10;Rescue&#10;📞 1122"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
             <TextView
@@ -157,7 +165,9 @@
                 android:text="🚒&#10;Fire Brigade&#10;📞 16"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:layout_marginTop=
+                    android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
         </LinearLayout>
@@ -176,7 +186,8 @@
                 android:text="🛣️&#10;Motorway Police&#10;📞 130"
                 android:textSize="14sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
             <TextView
@@ -186,7 +197,8 @@
                 android:text="⚖️&#10;Human Rights&#10;📞 1099"
                 android:textSize="14sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
             <TextView
@@ -196,7 +208,8 @@
                 android:text="♀&#10;Punjab Women&#10;📞 1043"
                 android:textSize="14sp"
                 android:textStyle="bold"
-                android:textColor="#A65C68"
+                android:background="#FFD6E8"
+                android:textColor="#C2185B"
                 android:gravity="center"/>
 
         </LinearLayout>
@@ -210,8 +223,8 @@
             android:text="⚠ Very Important Notice&#10;about Heart patients."
             android:textSize="15sp"
             android:textStyle="bold"
-            android:textColor="#FFE082"
-            android:backgroundTint="#C53B50"
+            android:textColor="#FFEB3B"
+            android:backgroundTint="#1565C0"
             android:layout_marginTop="5dp"/>
 
         <!-- Accident Notice -->
@@ -223,8 +236,8 @@
             android:text="⚠ Very Important Notice&#10;In case of an accident."
             android:textSize="15sp"
             android:textStyle="bold"
-            android:textColor="#FFE082"
-            android:backgroundTint="#C53B50"
+            android:textColor="#FFEB3B"
+            android:backgroundTint="#1565C0"
             android:layout_marginTop="5dp"/>
 
         <!-- Bottom Buttons -->
@@ -242,8 +255,8 @@
                 android:layout_weight="1"
                 android:text="⌂ Back to Home"
                 android:textSize="13sp"
-                android:textColor="#C53B50"
-                android:backgroundTint="#F8DCE7"
+                android:textColor="#C2185B"
+                android:backgroundTint="#FFD6E8"
                 android:layout_margin="4dp"/>
 
             <Button
@@ -255,7 +268,7 @@
                 android:textSize="15sp"
                 android:textStyle="bold"
                 android:textColor="#FFFFFF"
-                android:backgroundTint="#C53B50"
+                android:backgroundTint="#C2185B"
                 android:layout_margin="4dp"/>
 
         </LinearLayout>
