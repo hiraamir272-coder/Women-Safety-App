@@ -5,11 +5,13 @@ import android.widget.TextView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import android.content.Intent;
+import android.content.Intent;
+import android.widget.Button;
 
 public class SafetyTips extends AppCompatActivity {
 
     TextView btnHeartNotice, btnAccidentNotice;
-    Button btnBack;
+    Button btnBack,btnNext;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -19,6 +21,11 @@ public class SafetyTips extends AppCompatActivity {
         btnHeartNotice = findViewById(R.id.btnHeartNotice);
         btnAccidentNotice = findViewById(R.id.btnAccidentNotice);
         btnBack = findViewById(R.id.btnBack);
+        btnNext=findViewById(R.id.btnNext);
+        btnNext.setOnClickListener(v -> {
+            Intent intent = new Intent(SafetyTips.this, PersonalSafetyandAwareness.class);
+            startActivity(intent);
+        });
 
         // Heart Patient Notice
         btnHeartNotice.setOnClickListener(v -> {

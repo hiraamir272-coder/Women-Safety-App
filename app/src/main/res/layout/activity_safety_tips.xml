@@ -36,7 +36,7 @@
                 android:layout_weight="1"
                 android:text="📍 Plan Your Route&#10;Always plan your journey and prefer familiar routes."
                 android:textSize="16sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
@@ -47,7 +47,7 @@
                 android:layout_weight="1"
                 android:text="👥 Stay Connected&#10;Keep a trusted person informed about your journey."
                 android:textSize="16sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
@@ -69,7 +69,7 @@
                 android:gravity="center"
                 android:padding="8dp"
                 android:text="👁 Be Aware of Your Surroundings&#10;Notice what is happening around you."
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:textSize="16sp" />
 
             <TextView
@@ -78,7 +78,7 @@
                 android:layout_weight="1"
                 android:text="🛡 Trust Your Instincts&#10;If something feels wrong, seek help immediately."
                 android:textSize="16sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
@@ -98,7 +98,7 @@
                 android:layout_weight="1"
                 android:text="📱 Keep Your Phone Ready&#10;Keep your phone charged and emergency contacts accessible."
                 android:textSize="16sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
@@ -109,7 +109,7 @@
                 android:layout_weight="1"
                 android:text="🔒 Protect Personal Information&#10;Avoid sharing personal details publicly."
                 android:textSize="16sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:background="#FFD6E8"
                 android:gravity="center"
                 android:padding="8dp"/>
@@ -165,8 +165,7 @@
                 android:text="🚒&#10;Fire Brigade&#10;📞 16"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:layout_marginTop=
-                    android:background="#FFD6E8"
+                android:background="#FFD6E8"
                 android:textColor="#C2185B"
                 android:gravity="center"/>
 
@@ -255,7 +254,7 @@
                 android:layout_weight="1"
                 android:text="⌂ Back to Home"
                 android:textSize="13sp"
-                android:textColor="#C2185B"
+                android:textColor="#880E4F"
                 android:backgroundTint="#FFD6E8"
                 android:layout_margin="4dp"/>
 
